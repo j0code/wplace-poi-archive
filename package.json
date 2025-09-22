@@ -9,21 +9,30 @@
     "rest",
     "poi"
   ],
+  "homepage": "https://github.com/j0code/wplace-poi-archive#readme",
+  "bugs": {
+    "url": "https://github.com/j0code/wplace-poi-archive/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/j0code/wplace-poi-archive.git"
+  },
   "license": "GPL-3.0-or-later",
   "author": "j0code",
   "type": "module",
   "main": "dist/main.js",
+  "types": "./dist/main.d.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-	"archive": "node dist/archive.js"
+    "archive": "node dist/archive.js"
+  },
+  "dependencies": {
+    "@j0code/wplace-api": "npm:@jsr/j0code__wplace-api@^0.1.2",
+    "express": "^5.1.0"
   },
   "devDependencies": {
     "@types/express": "^5.0.3",
     "@types/node": "^24.5.2",
     "@types/pngjs": "^6.0.5"
-  },
-  "dependencies": {
-    "@j0code/wplace-api": "npm:@jsr/j0code__wplace-api@^0.1.2",
-    "express": "^5.1.0"
   }
 }
